@@ -48,7 +48,7 @@ paper_orm:
 
 ## Status
 
-Alpha, follows the versions of PaperORM. Issues: [github.com/michelphp/paper-orm-bundle/issues](https://github.com/michelphp/paper-orm-bundle/issues)
+Stable: no breaking change before `2.0`. Requires PaperORM `^1.0`. Issues: [github.com/michelphp/paper-orm-bundle/issues](https://github.com/michelphp/paper-orm-bundle/issues)
 
 ## License
 
